@@ -55,7 +55,7 @@
         "countLike>":视频like次数,
         "countBury":视频踩数,
         "tags":[
-	    {
+            {
 	        "sid":标签sid,
 	        "name":标签名
             }
