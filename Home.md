@@ -43,12 +43,12 @@
             "m3u8_url":m3u8地址,
             "site_url":源站点地址,
             "regexSetting:{ //说明详见：[视频说明](https://github.com/buzzerbeat/subo-apps/wiki/Micro-video-app#%E8%A7%86%E9%A2%91%E7%9A%84%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84)
-                "type":,
-                "site":,
-                "app_req_url":
-                "pattern":,
-                "matches_index":
-                "headers":
+                "type":0为url播放，1为正则，2为json，3为其他,
+                "site":源站点名,
+                "app_req_url":app需要请求的url,
+                "pattern":正则,
+                "matches_index":对于正则类型，该值为正则的匹配的index,
+                "headers":headers请求参数
             },
         },
         "countPlayed":视频播放次数,
