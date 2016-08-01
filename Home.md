@@ -7,7 +7,7 @@
 * 示例：
 <pre><code>Authorization:Bearer [token]</pre></code>
 
-## 视频列表接口
+## 视频列表接口[rest]
 
 <pre><code>/video/</pre></code>
 
@@ -16,7 +16,7 @@
 * *from：关键词key标识
 * *expand：relationVideos,tags
 
-返回值：
+返回：
 <pre><code>[
     {
         "sid":视频sid
@@ -58,6 +58,29 @@
             {
 	        "sid":标签sid,
 	        "name":标签名
+            }
+        ]
+    },
+    ...
+]</pre></code>
+
+
+## 标签列表[rest]
+
+<pre><code>/tag/</pre></code>
+
+参数：
+* *expand：subTags
+
+返回：
+<pre><code>[
+    {
+        "sid":标签sid,
+        "name":标签名,
+        "subTags":[
+            {
+                "sid":标签sid,
+                "name":"标签名"
             }
         ]
     },
