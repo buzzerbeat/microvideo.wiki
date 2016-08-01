@@ -64,6 +64,28 @@
     ...
 ]</pre></code>
 
+## 收藏视频\[POST\]\[Auth\]
+
+       /video/fav
+
+参数
+- sid : 资源sid
+
+## 赞视频\[POST\]\[Auth\]
+
+       /video/like
+
+参数
+- sid : 资源sid
+
+## 我收藏的视频\[GET\]\[Auth\]
+
+       /video/fav-list
+
+## 我喜欢的视频\[GET\]\[Auth\]
+
+       /video/like-list
+
 
 ## 标签列表[rest]
 
