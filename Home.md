@@ -1,13 +1,13 @@
 # API文档
 
 ## 注：
-* [rest]表示接口为RESTful风格接口
-* [auth]表示Header需要传Authorization
+* [REST]表示接口为RESTful风格接口
+* [AUTH]表示Header需要传Authorization
 * 带*参数表示可选参数
 * 示例：
 <pre><code>Authorization:Bearer [token]</pre></code>
 
-## 视频列表接口[rest][get]
+## 视频列表接口[REST][GET]
 
 <pre><code>/video</pre></code>
 
@@ -64,30 +64,30 @@
     ...
 ]</pre></code>
 
-## 收藏视频[post][auth]
+## 收藏视频[POST][AUTH]
 
 <pre><code>/video/fav</pre></code>
 
 参数
 - sid : 资源sid
 
-## 赞视频[post][auth]
+## 赞视频[POST][auth]
 
 <pre><code>/video/like</pre></code>
 
 参数
 - sid : 资源sid
 
-## 我收藏的视频[get][auth]
+## 我收藏的视频[GET][AUTH]
 
 <pre><code>/video/fav-list</pre></code>
 
-## 我喜欢的视频[get][auth]
+## 我喜欢的视频[GET][AUTH]
 
 <pre><code>/video/like-list</pre></code>
 
 
-## 标签列表[rest][get]
+## 标签列表[REST][GET]
 
 <pre><code>/tag</pre></code>
 
