@@ -7,9 +7,9 @@
 * 示例：
 <pre><code>Authorization:Bearer [token]</pre></code>
 
-## 视频列表接口[rest]
+## 视频列表接口[rest][get]
 
-<pre><code>    /video</pre></code>
+<pre><code>/video</pre></code>
 
 参数：
 * *tag:标签sid
@@ -64,32 +64,32 @@
     ...
 ]</pre></code>
 
-## 收藏视频\[POST\]\[Auth\]
+## 收藏视频[post][auth]
 
-       /video/fav
-
-参数
-- sid : 资源sid
-
-## 赞视频\[POST\]\[Auth\]
-
-       /video/like
+<pre><code>/video/fav</pre></code>
 
 参数
 - sid : 资源sid
 
-## 我收藏的视频\[GET\]\[Auth\]
+## 赞视频[post][auth]
 
-       /video/fav-list
+<pre><code>/video/like</pre></code>
 
-## 我喜欢的视频\[GET\]\[Auth\]
+参数
+- sid : 资源sid
 
-       /video/like-list
+## 我收藏的视频[get][auth]
+
+<pre><code>/video/fav-list</pre></code>
+
+## 我喜欢的视频[get][auth]
+
+<pre><code>/video/like-list</pre></code>
 
 
-## 标签列表[rest]
+## 标签列表[rest][get]
 
-<pre><code>    /tag</pre></code>
+<pre><code>/tag</pre></code>
 
 参数：
 * *expand：subTags
