@@ -95,6 +95,9 @@
 
 <pre><code>/video/fav-list</pre></code>
 
+参数：
+*expand : relationVideos,tags
+
 返回：
 <pre><code>[
     {同/video接口数据项},
@@ -103,6 +106,9 @@
 ## 我喜欢的视频[GET][AUTH][REST]
 
 <pre><code>/video/like-list</pre></code>
+
+参数：
+*expand : relationVideos,tags
 
 返回：
 <pre><code>[
