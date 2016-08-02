@@ -12,9 +12,9 @@
 <pre><code>/video</pre></code>
 
 参数：
-* *tag:标签sid
-* *from：关键词key标识
-* *expand：relationVideos,tags
+* *tag : 标签sid
+* *from : 关键词key标识
+* *expand : relationVideos,tags
 
 返回：
 <pre><code>[
@@ -114,7 +114,7 @@
 <pre><code>/tag</pre></code>
 
 参数：
-* *expand：subTags
+* *expand : subTags
 
 返回：
 <pre><code>[
