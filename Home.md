@@ -9,10 +9,9 @@
 
 ## 视频列表接口[rest]
 
-<pre><code>/video/</pre></code>
+<pre><code>    /video</pre></code>
 
 参数：
-* *cat：类别标识，categoryId
 * *from：关键词key标识
 * *expand：relationVideos,tags
 
@@ -89,7 +88,7 @@
 
 ## 标签列表[rest]
 
-<pre><code>/tag/</pre></code>
+<pre><code>    /tag</pre></code>
 
 参数：
 * *expand：subTags
