@@ -91,22 +91,22 @@
     "message":""
 }</pre></code>
 
-## 我收藏的视频[GET][AUTH]
+## 我收藏的视频[GET][AUTH][REST]
 
 <pre><code>/video/fav-list</pre></code>
 
 返回：
 <pre><code>[
-    {同/video接口不包含"tags"信息的列举项},
+    {同/video接口数据项},
 ]</pre></code>
 
-## 我喜欢的视频[GET][AUTH]
+## 我喜欢的视频[GET][AUTH][REST]
 
 <pre><code>/video/like-list</pre></code>
 
 返回：
 <pre><code>[
-    {同/video/fav-list接口数据项},
+    {同/video接口数据项},
 ]</pre></code>
 
 
