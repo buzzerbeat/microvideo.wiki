@@ -5,6 +5,7 @@
 * [AUTH]表示Header需要传Authorization
 * 带*参数表示可选参数
 * 示例：
+
 <pre><code>Authorization:Bearer [token]</pre></code>
 
 ## 视频列表接口[REST][GET]
