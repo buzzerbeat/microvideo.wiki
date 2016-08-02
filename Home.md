@@ -77,7 +77,7 @@
     "message":""
 }</pre></code>
 
-## 赞视频[POST][auth]
+## 赞视频[POST][AUTH]
 
 <pre><code>/video/like</pre></code>
 
