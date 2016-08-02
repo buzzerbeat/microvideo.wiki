@@ -68,23 +68,45 @@
 
 <pre><code>/video/fav</pre></code>
 
-参数
+参数：
 - sid : 资源sid
+
+返回：
+<pre><code>{
+    "status":0,
+    "message":""
+}</pre></code>
 
 ## 赞视频[POST][auth]
 
 <pre><code>/video/like</pre></code>
 
-参数
+参数:
 - sid : 资源sid
+
+返回：
+<pre><code>{
+    "status":0,
+    "message":""
+}</pre></code>
 
 ## 我收藏的视频[GET][AUTH]
 
 <pre><code>/video/fav-list</pre></code>
 
+返回：
+<pre><code>[
+    {同/video接口不包含"tags"信息的列举项},
+]</pre></code>
+
 ## 我喜欢的视频[GET][AUTH]
 
 <pre><code>/video/like-list</pre></code>
+
+返回：
+<pre><code>[
+    {同/video/fav-list接口数据项},
+]</pre></code>
 
 
 ## 标签列表[REST][GET]
@@ -106,5 +128,4 @@
             }
         ]
     },
-    ...
 ]</pre></code>
