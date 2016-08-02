@@ -12,6 +12,7 @@
 <pre><code>    /video</pre></code>
 
 参数：
+* *tag:标签sid
 * *from：关键词key标识
 * *expand：relationVideos,tags
 
